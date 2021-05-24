@@ -46,9 +46,9 @@
 
 ***
 * **Task Sharing Management:**
-_* Invite other users to a list_
-_* Joint tasks between users._
-_* Split tasks between users._
+*_ Invite other users to a list_ 
+*_ Joint tasks between users._
+*_ Split tasks between users._
 
 
 
