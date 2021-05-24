@@ -6,3 +6,5 @@
 *  Logged in users are directed to their profile page which displays their Tasks.
  
    
+***
+### 2. Hosting on Heroku
