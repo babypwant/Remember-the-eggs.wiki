@@ -45,11 +45,11 @@
 * Add subtasks to any subtasks.
 
 ***
-* Task Sharing Management
-*   Invite other users to a list
-*   Joint tasks between users.
-*   Split tasks between users.
-* 
+* **Task Sharing Management:**
+> _* Invite other users to a list_
+> _* Joint tasks between users._
+> _* Split tasks between users._
+
 
 
 ### DEMO
