@@ -36,9 +36,21 @@
 ***
 ### 6. Search
 * Logged in users can search for tasks based on keywords
-* Logged in users can filer results based on due dates, priority of tasks, and list name.
+* Logged in users can filter results based on due dates, the priority of tasks, and list name.
 
 ***
+### 7. Potential features
+* Add a feature to repeat a completed task.
+* Add subtasks to any task.
+* Add subtasks to any subtasks.
+
+***
+* Task Sharing Management
+*   Invite other users to a list
+*   Joint tasks between users.
+*   Split tasks between users.
+* 
+
 
 ### DEMO
 
