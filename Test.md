@@ -1,0 +1,19 @@
+- 2 hours, 45 minutes
+- Mixture of multiple choice (5-10), and VSCode problems (20-30 specs).
+  - For the coding section, be comfortable with creating an express application from scratch. The projects from Thursday and Friday are good examples (on a smaller scale for an assessment environment).
+  - This includes connecting database material introduced last week, such as making your database, initializing sequelize, creating migrations and models, adding seeders for your models, etc.
+  - Be able to work within the express framework, creating the app, adding in middleware for csrf protection, urlencoded body parsing, etc., making route handlers to respond to various requests and pull in database information, etc.
+  - Be able to display that information to the user using Pug templates, including csrf-protected forms for post routes, iterating over database data to display content of records, etc.
+- Standard assessment procedures
+  - You will be in an individual breakout room
+  - Use a single monitor and share your screen
+  - Only have open those resources needed to complete the assessment:
+    - Zoom
+    - VSCode
+    - Browser with AAO and Progress Tracker (to ask questions)
+    - Approved Resources for this assessment:
+      - Express Docs: http://expressjs.com/
+      - Pug Docs: http://pugjs.org/
+      - csurf Docs: https://github.com/expressjs/csurf#readme
+      - Sequelize Docs: https://sequelize.org/
+      - Sequelize "Cheatsheet"
