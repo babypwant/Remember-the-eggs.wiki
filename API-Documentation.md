@@ -1,6 +1,6 @@
 - API-Routes
 
-This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
+- This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
     - Homepage
     A logged in user may delete one of their own lists and tasks, removing it from the lists without causing a refresh/redirect.
