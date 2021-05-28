@@ -1,1 +1,1 @@
-![](https://imgur.com/gallery/n2Mm19B)
+![](https://github.com/babypwant/db-schema/blob/9021b2426f7f0a971d6734801a52784ae0a5e044/database%20schema.PNG)
