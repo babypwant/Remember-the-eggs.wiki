@@ -1,1 +1,1 @@
-![](https://github.com/Arthgallow/pid.git)
+![](https://github.com/Arthgallow/pid/blob/main/diagram.PNG)
